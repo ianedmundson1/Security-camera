@@ -1,0 +1,20 @@
+camera:
+  width: 640
+  height: 480
+  fps: 30
+  video_duration: 30000
+
+detection:
+  pixel_threshold: 50
+  detector_threshold: 30000
+  
+email:
+  smtp_server: "smtp.gmail.com"
+  smtp_port: 587
+  from_email: "YOUREMAILHERE@gmail.com"
+  to_email: "DESTINATIONEMAILHERE@gmail.com"
+  
+paths:
+  dropbox_uploader: "/home/pi/Dropbox-Uploader/dropbox_uploader.sh"
+  upload_path: "/Apps/GPIO"
+  log_file: "ringlog.txt"
